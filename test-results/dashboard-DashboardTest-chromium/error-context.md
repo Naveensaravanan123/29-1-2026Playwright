@@ -1,0 +1,374 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - button "Happi Logo" [ref=e5] [cursor=pointer]:
+        - img "Happi Logo" [ref=e6]
+      - menu [ref=e7]:
+        - button "Timesheets" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: Timesheets
+        - button "Reporting" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: Reporting
+        - menuitem "Configuration" [ref=e14] [cursor=pointer]
+      - generic [ref=e17]:
+        - textbox "Search..." [ref=e18]: Abc
+        - generic [ref=e19] [cursor=pointer]: 
+      - menu [ref=e20]:
+        - button "Attendance" [ref=e22] [cursor=pointer]:
+          - img "Attendance" [ref=e23]: 
+        - button [ref=e25] [cursor=pointer]
+        - button "Activities" [ref=e27] [cursor=pointer]:
+          - img "Activities" [ref=e28]: 
+        - generic: 
+        - button "User" [ref=e30] [cursor=pointer]:
+          - img "User" [ref=e31]
+          - text: 
+  - generic [ref=e33]:
+    - list [ref=e34]:
+      - listitem [ref=e35]:
+        - menuitem "Dashboard" [ref=e36] [cursor=pointer]:
+          - img [ref=e37]
+          - text: Dashboard
+      - listitem [ref=e38]:
+        - menuitem "Employees" [ref=e39] [cursor=pointer]:
+          - img [ref=e40]
+          - text: Employees
+      - listitem [ref=e41]:
+        - menuitem "Attendances" [ref=e42] [cursor=pointer]:
+          - img [ref=e43]
+          - text: Attendances
+      - listitem [ref=e44]:
+        - menuitem "Leaves" [ref=e45] [cursor=pointer]:
+          - img [ref=e46]
+          - text: Leaves
+      - listitem [ref=e47]:
+        - menuitem "Payroll" [ref=e48] [cursor=pointer]:
+          - img [ref=e49]
+          - text: Payroll
+      - listitem [ref=e50]:
+        - menuitem "Project" [ref=e51] [cursor=pointer]:
+          - img [ref=e52]
+          - text: Project
+      - listitem [ref=e53]:
+        - menuitem "Timesheets" [ref=e54] [cursor=pointer]:
+          - img [ref=e55]
+          - text: Timesheets
+      - listitem [ref=e56]:
+        - menuitem "Expenses" [ref=e57] [cursor=pointer]:
+          - img [ref=e58]
+          - text: Expenses
+      - listitem [ref=e59]:
+        - menuitem "eLearning" [ref=e60] [cursor=pointer]:
+          - img [ref=e61]
+          - text: eLearning
+      - listitem [ref=e62]:
+        - menuitem "Recruitment" [ref=e63] [cursor=pointer]:
+          - img [ref=e64]
+          - text: Recruitment
+      - listitem [ref=e65]:
+        - menuitem "Appraisal" [ref=e66] [cursor=pointer]:
+          - img [ref=e67]
+          - text: Appraisal
+      - listitem [ref=e68]:
+        - menuitem "Accounting" [ref=e69] [cursor=pointer]:
+          - img [ref=e70]
+          - text: Accounting
+      - listitem [ref=e71]:
+        - menuitem "Website" [ref=e72] [cursor=pointer]:
+          - img [ref=e73]
+          - text: Website
+      - listitem [ref=e74]:
+        - menuitem "Surveys" [ref=e75] [cursor=pointer]:
+          - img [ref=e76]
+          - text: Surveys
+      - listitem [ref=e77]:
+        - menuitem "Documents" [ref=e78] [cursor=pointer]:
+          - img [ref=e79]
+          - text: Documents
+      - listitem [ref=e80]:
+        - menuitem "Announcements" [ref=e81] [cursor=pointer]:
+          - img [ref=e82]
+          - text: Announcements
+      - listitem [ref=e83]:
+        - menuitem "Calendar" [ref=e84] [cursor=pointer]:
+          - img [ref=e85]
+          - text: Calendar
+      - listitem [ref=e86]:
+        - menuitem "To-do" [ref=e87] [cursor=pointer]:
+          - img [ref=e88]
+          - text: To-do
+      - listitem [ref=e89]:
+        - menuitem "CRM" [ref=e90] [cursor=pointer]:
+          - img [ref=e91]
+          - text: CRM
+      - listitem [ref=e92]:
+        - menuitem "Assets" [ref=e93] [cursor=pointer]:
+          - img [ref=e94]
+          - text: Assets
+      - listitem [ref=e95]:
+        - menuitem "Maintenance" [ref=e96] [cursor=pointer]:
+          - img [ref=e97]
+          - text: Maintenance
+      - listitem [ref=e98]:
+        - menuitem "Apps" [ref=e99] [cursor=pointer]:
+          - img [ref=e100]
+          - text: Apps
+      - listitem [ref=e101]:
+        - menuitem "Settings" [ref=e102] [cursor=pointer]:
+          - img [ref=e103]
+          - text: Settings
+    - img "Logo" [ref=e105]
+  - generic [ref=e107]:
+    - generic [ref=e109]:
+      - generic [ref=e110]:
+        - button "New" [ref=e113] [cursor=pointer]
+        - generic [ref=e114]:
+          - generic [ref=e116]: My Timesheets
+          - button "" [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]: 
+      - search [ref=e123]:
+        - search [ref=e124]:
+          - img "Search..." [ref=e125]: 
+          - searchbox "Search..." [active] [ref=e127]
+        - button [ref=e129] [cursor=pointer]:
+          - generic [ref=e130]: 
+      - generic [ref=e131]:
+        - search [ref=e132]:
+          - navigation "Pager" [ref=e133]:
+            - generic [ref=e134]:
+              - generic [ref=e135]: 1-10
+              - text: / 10
+            - generic [ref=e136]:
+              - button "Previous" [disabled]:
+                - generic: 
+              - button "Next" [disabled]:
+                - generic: 
+        - text: 
+        - navigation [ref=e137]:
+          - button "" [ref=e138] [cursor=pointer]:
+            - generic [ref=e139]: 
+          - button "" [ref=e140] [cursor=pointer]:
+            - generic [ref=e141]: 
+          - button "" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: 
+          - button "" [ref=e144] [cursor=pointer]:
+            - generic [ref=e145]: 
+    - generic [ref=e147]:
+      - generic [ref=e148]:
+        - paragraph [ref=e149]: No activities found. Let's start a new one!
+        - paragraph [ref=e150]: Track your working hours by projects every day and invoice this time to your customers.
+      - table [ref=e151]:
+        - rowgroup [ref=e152]:
+          - row "Date  Employee ID  Project  Manager  Manager ID  Task ID  Description  Estimated Hours  Hours Spent  " [ref=e153]:
+            - columnheader:
+              - generic:
+                - checkbox [disabled]
+            - columnheader "Date " [ref=e154] [cursor=pointer]:
+              - generic [ref=e155]:
+                - generic [ref=e156]: Date
+                - generic [ref=e157]: 
+            - columnheader "Employee ID " [ref=e159] [cursor=pointer]:
+              - generic [ref=e160]:
+                - generic [ref=e161]: Employee ID
+                - generic [ref=e162]: 
+            - columnheader "Project " [ref=e164] [cursor=pointer]:
+              - generic [ref=e165]:
+                - generic [ref=e166]: Project
+                - generic [ref=e167]: 
+            - columnheader "Manager " [ref=e169] [cursor=pointer]:
+              - generic [ref=e170]:
+                - generic [ref=e171]: Manager
+                - generic [ref=e172]: 
+            - columnheader "Manager ID " [ref=e174] [cursor=pointer]:
+              - generic [ref=e175]:
+                - generic [ref=e176]: Manager ID
+                - generic [ref=e177]: 
+            - columnheader "Task ID " [ref=e179] [cursor=pointer]:
+              - generic [ref=e180]:
+                - generic [ref=e181]: Task ID
+                - generic [ref=e182]: 
+            - columnheader "Description " [ref=e184] [cursor=pointer]:
+              - generic [ref=e185]:
+                - generic [ref=e186]: Description
+                - generic [ref=e187]: 
+            - columnheader "Estimated Hours " [ref=e189] [cursor=pointer]:
+              - generic [ref=e190]:
+                - generic [ref=e191]: Estimated Hours
+                - generic [ref=e192]: 
+            - columnheader "Hours Spent " [ref=e194] [cursor=pointer]:
+              - generic [ref=e195]:
+                - generic [ref=e196]: Hours Spent
+                - generic [ref=e197]: 
+            - columnheader "" [ref=e199]:
+              - button "" [ref=e201] [cursor=pointer]:
+                - generic [ref=e202]: 
+        - rowgroup [ref=e203]:
+          - row "02/10/2026 Viverra nam Carrie Helle REF0001 18.48 05:01":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "02/10/2026"
+            - cell
+            - cell "Viverra nam"
+            - cell "Carrie Helle"
+            - cell
+            - cell
+            - cell "REF0001"
+            - cell "18.48"
+            - cell "05:01":
+              - generic: 05:01
+            - cell
+          - row "12/23/2025 Integer vitae John Miller REF0002 50.06 34:52":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "12/23/2025"
+            - cell
+            - cell "Integer vitae"
+            - cell "John Miller"
+            - cell
+            - cell
+            - cell "REF0002"
+            - cell "50.06"
+            - cell "34:52":
+              - generic: 34:52
+            - cell
+          - row "02/28/2026 Viverra nam Carrie Helle REF0003 84.40 23:33":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "02/28/2026"
+            - cell
+            - cell "Viverra nam"
+            - cell "Carrie Helle"
+            - cell
+            - cell
+            - cell "REF0003"
+            - cell "84.40"
+            - cell "23:33":
+              - generic: 23:33
+            - cell
+          - row "02/02/2026 Laoreet id John Miller REF0004 31.21 19:37":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "02/02/2026"
+            - cell
+            - cell "Laoreet id"
+            - cell "John Miller"
+            - cell
+            - cell
+            - cell "REF0004"
+            - cell "31.21"
+            - cell "19:37":
+              - generic: 19:37
+            - cell
+          - row "01/27/2026 Viverra nam Henry Campbell REF0005 52.32 21:56":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "01/27/2026"
+            - cell
+            - cell "Viverra nam"
+            - cell "Henry Campbell"
+            - cell
+            - cell
+            - cell "REF0005"
+            - cell "52.32"
+            - cell "21:56":
+              - generic: 21:56
+            - cell
+          - row "01/11/2026 Laoreet id Henry Campbell REF0006 77.71 72:32":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "01/11/2026"
+            - cell
+            - cell "Laoreet id"
+            - cell "Henry Campbell"
+            - cell
+            - cell
+            - cell "REF0006"
+            - cell "77.71"
+            - cell "72:32":
+              - generic: 72:32
+            - cell
+          - row "01/18/2026 Viverra nam Carrie Helle REF0007 58.40 50:05":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "01/18/2026"
+            - cell
+            - cell "Viverra nam"
+            - cell "Carrie Helle"
+            - cell
+            - cell
+            - cell "REF0007"
+            - cell "58.40"
+            - cell "50:05":
+              - generic: 50:05
+            - cell
+          - row "01/19/2026 Laoreet id John Miller REF0008 83.03 73:07":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "01/19/2026"
+            - cell
+            - cell "Laoreet id"
+            - cell "John Miller"
+            - cell
+            - cell
+            - cell "REF0008"
+            - cell "83.03"
+            - cell "73:07":
+              - generic: 73:07
+            - cell
+          - row "12/27/2025 Viverra nam John Miller REF0009 86.12 27:23":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "12/27/2025"
+            - cell
+            - cell "Viverra nam"
+            - cell "John Miller"
+            - cell
+            - cell
+            - cell "REF0009"
+            - cell "86.12"
+            - cell "27:23":
+              - generic: 27:23
+            - cell
+          - row "12/21/2025 Laoreet id Wendi Baltz REF0010 42.09 64:59":
+            - cell:
+              - generic:
+                - checkbox [disabled]
+            - cell "12/21/2025"
+            - cell
+            - cell "Laoreet id"
+            - cell "Wendi Baltz"
+            - cell
+            - cell
+            - cell "REF0010"
+            - cell "42.09"
+            - cell "64:59":
+              - generic: 64:59
+            - cell
+        - rowgroup:
+          - row "393:04":
+            - cell
+            - cell
+            - cell
+            - cell
+            - cell
+            - cell
+            - cell
+            - cell
+            - cell
+            - cell "393:04"
+            - cell
+  - generic:
+    - generic:
+      - paragraph: Press esc to exit full screen
+```
